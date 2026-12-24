@@ -1,0 +1,10 @@
+Durance
+
+2026-12-24 — Open-source development edition, version 1.001
+- Based on the author's final 2026-12-23 release source; 4 original masters, weight 400–900, straight and italic designs.
+- Added explicit U+00A0 non-breaking space using existing space widths.
+- Added author, license and installable-embedding metadata; aligned vertical metrics for Google Fonts.
+- Added a reproducible variable TTF build and standard Google Fonts named weight instances.
+- Source and QA work are open under SIL OFL 1.1.
+
+2026-12-23 — Public Durance release under the SIL Open Font License 1.1.
