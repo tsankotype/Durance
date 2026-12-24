@@ -1,0 +1,2 @@
+Durance-Italic[wght].ttf 1060 codepoints, GF Latin Core 319/319, Ukrainian alphabet 66/66, 6 named instances, fsType=0
+Durance[wght].ttf 1060 codepoints, GF Latin Core 319/319, Ukrainian alphabet 66/66, 6 named instances, fsType=0
